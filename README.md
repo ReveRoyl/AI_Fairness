@@ -1,10 +1,11 @@
-# Protected Feature Analysis Framework for AI in Healthcare (PFA-AI): A practical five-step framework for analysing protected features 
+# Fair-5: A practical framework for assessing fairness and addressing bias in healthcare AI
 
 Authors: Ciel Burges ([@cielburges](https://github.com/cielburges)), Lei Luo ([@ReveRoyl](https://github.com/ReveRoyl)), Raquel Iniesta ([@raqini](https://github.com/raqini)).
 
-This is the implementation of the **tutorial** described in the paper ***"Protected Feature Analysis Framework for AI in Healthcare (PFA-AI): A practical five-step framework for analysing protected features"***. The paper proposes a practical five-step framework for systematically analysing protected features and assessing fairness and bias throughout the healthcare AI lifecycle. This Notebook contains the **analytical code and data** of the hypothetical case study given in the tutorial, which illustrates an **application of the PFA-AI framework** for fairness evaluation and bias mitigation in a healthcare context.
+This is the implementation of the **tutorial** described in the paper ***"Fair-5: A practical framework for assessing fairness and addressing bias in healthcare AI"***. A preprint is available at: https://doi.org/10.5281/zenodo.24979967
+The paper proposes a practical five-step framework for systematically analysing protected features and assessing fairness and bias throughout the healthcare AI lifecycle. This Notebook contains the **analytical code and data** of the hypothetical case study given in the tutorial, which illustrates an **application of the Fair-5 framework** for fairness evaluation and bias mitigation in a healthcare context.
 
-## The five-steps of PFA-AI
+## The five-steps of Fair-5
 
 * **STEP 1**. Defining relevant protected features.
 * **STEP 2**. Exploratory data analysis of protected features and outcome distributions.
