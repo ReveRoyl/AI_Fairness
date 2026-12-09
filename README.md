@@ -35,4 +35,5 @@ Caceres Rossi, R. (2025). CardioDataSets: A Comprehensive Collection of Cardiova
 
 Janosi, A., Steinbrunn, W., Pfisterer, M., & Detrano, R. (1989). Heart Disease [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C52P4X.
 
+Ciel Burges, Lei Luo, Christopher Cogley, Rupa Chilvers, Venet Osmani, Raquel Iniesta. Fair-5: A practical framework for assessing fairness and addressing bias in healthcare AI. Preprint available at: https://doi.org/10.5281/zenodo.24979967
 
